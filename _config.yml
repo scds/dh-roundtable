@@ -16,6 +16,10 @@ heading_anchors: true
 
 # Footer content
 # appears at the bottom of every page's main content
+nav_footer_logo_top: ""
+nav_footer_logo_top_href: ""
+nav_footer_logo_bottom: ""
+nav_footer_logo_bottom_href: ""
 
 # Back to top link
 back_to_top: true
