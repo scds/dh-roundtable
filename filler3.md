@@ -4,7 +4,6 @@ title: Another filler - Field Recording: Capturing audio for podcasting, qualita
 nav_order: 9
 ---
 
-## More info and other tools
 
 
 This event was part of a broader collaboration between McMaster University and the Universite Grenoble Alpes, which included several panels on STEM fields. Learn more about the [UGA-McMaster 2022 Joint Workshops](https://global.mcmaster.ca/uga-mcmaster-joint-workshop-2022/). 
