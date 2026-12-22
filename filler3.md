@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Another filler... Field Recording: Capturing audio for podcasting, qualitative research, environmental science, art, music, and more!
+title: Another filler... Field Recording... Capturing audio for podcasting, qualitative research, environmental science, art, music, and more!
 nav_order: 9
 ---
 
